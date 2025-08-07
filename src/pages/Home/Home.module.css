@@ -1,0 +1,21 @@
+.container {
+  padding: 6rem 2rem 2rem;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  align-items: stretch; /* Critical for equal height */
+}
+.loading, .error {
+  padding: 6rem 2rem;
+  text-align: center;
+  min-height: 100vh;
+}

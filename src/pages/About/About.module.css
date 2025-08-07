@@ -1,0 +1,94 @@
+.container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--accent-color);
+  text-align: center;
+}
+
+.content {
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.intro {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.subtitle {
+  font-size: 1.8rem;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.featureList {
+  padding-left: 1.5rem;
+}
+
+.featureList li {
+  margin-bottom: 0.8rem;
+}
+
+.themeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.themeCard {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  background-color: var(--secondary-bg);
+  border: 1px solid var(--border-color);
+}
+
+.themeCard h3 {
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: var(--secondary-bg);
+  border-radius: var(--border-radius);
+}
+
+.contactLink {
+  color: var(--accent-color);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contactLink:hover {
+  text-decoration: underline;
+}
+
+/* Theme-specific overrides */
+[data-theme="theme1"] .themeCard {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="theme2"] .themeCard {
+  background-color: #252525;
+}
+
+[data-theme="theme3"] .themeCard {
+  border: 2px dashed var(--accent-color);
+}

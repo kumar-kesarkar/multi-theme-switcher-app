@@ -1,0 +1,13 @@
+.switcher {
+  position: relative;
+}
+
+.select {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: none;
+  background-color: var(--select-bg);
+  color: var(--select-text);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}

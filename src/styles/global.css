@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.themeTransition {
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .productsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+  }
+  
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem !important;
+  }
+  
+  .nav {
+    gap: 1rem !important;
+  }
+}
+/* Base theme styles */
+.app {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.main-content {
+  padding-top: 80px; /* Adjust based on header height */
+  min-height: calc(100vh - 80px);
+}
+
+
+[data-theme="theme1"] .card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+[data-theme="theme2"] .card:hover {
+  transform: translateY(-2px);
+}
+
+[data-theme="theme3"] .card:hover {
+  transform: rotate(1deg) scale(1.02);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+/* Theme-specific globals */
+[data-theme="theme1"] {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f8f9fa;
+  --text-color: #212529;
+  --text-secondary: #6c757d;
+  --accent-color: #0d6efd;
+  --accent-hover: #0b5ed7;
+  --border-color: #dee2e6;
+  --box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+ --font-family: 'Segoe UI', Roboto, sans-serif;
+--card-layout: column;
+  --content-spacing: 1rem;
+  --font-size-base: 16px;
+  
+}
+
+
+[data-theme="theme2"] {
+  /* Color Variables */
+  --primary-bg: #1a1a1a;
+  --secondary-bg: #2d2d2d;
+  --text-color: #f0f0f0;
+  --text-secondary: #b0b0b0;
+  --accent-color: #6a5acd;
+  --accent-hover: #5d4bb7;
+  --border-color: #444444;
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  
+  /* UI Specific Variables */
+  --select-bg: #2d2d2d;
+  --select-text: #ffffff;
+  --select-border: #555555;
+  
+  /* Typography */
+  --font-family: Georgia, 'Times New Roman', serif;
+  
+  /* Base Styles */
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+   --card-layout: row;
+  --content-spacing: 2rem;
+   --font-size-base: 18px; /* slightly larger for readability */
+}
+
+[data-theme="theme3"] {
+  --primary-bg: #fff0f5;
+  --secondary-bg: #ffe4e1;
+  --text-color: #d23369;
+  --text-secondary: #ff6b81;
+  --accent-color: #ff4757;
+  --accent-hover: #ff3344;
+  --border-color: #ffb6c1;
+  --box-shadow: 0 4px 12px rgba(210, 51, 105, 0.2);
+  --font-family: 'Pacifico', cursive;
+  --card-layout: grid;
+  --content-spacing: 1.5rem;
+  --font-size-base: 15px;
+}

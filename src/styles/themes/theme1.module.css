@@ -1,0 +1,77 @@
+:root {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f5f5f5;
+  --text-color: #333333;
+  --text-secondary: #666666;
+  --accent-color: #4a90e2;
+  --border-color: #dddddd;
+  --select-bg: #f0f0f0;
+  --select-text: #333333;
+  --font-family: 'Helvetica Neue', Arial, sans-serif;
+  --border-radius: 4px;
+  --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  font-family: var(--font-family);
+}
+
+.header {
+  background-color: var(--primary-bg);
+  box-shadow: var(--box-shadow);
+  color: var(--text-color);
+}
+
+.nav a {
+  color: var(--text-color);
+}
+
+.nav a:hover {
+  color: var(--accent-color);
+}
+
+.button {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.button:hover {
+  background-color: #3a7bc8;
+}
+
+.link {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.link:hover {
+  background-color: #3a7bc8;
+}
+
+
+
+/* src/styles/themes/theme1.module.css */
+[data-theme="theme1"] {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f5f5f5;
+  --text-color: #333333;
+  /* other theme1 variables */
+}
+
+/* src/styles/themes/theme2.module.css */
+[data-theme="theme2"] {
+  --primary-bg: #1a1a1a;
+  --secondary-bg: #2d2d2d;
+  --text-color: #f0f0f0;
+  /* other theme2 variables */
+}
+
+/* src/styles/themes/theme3.module.css */
+[data-theme="theme3"] {
+  --primary-bg: #fff5f5;
+  --secondary-bg: #ffecec;
+  --text-color: #d23669;
+  /* other theme3 variables */
+}

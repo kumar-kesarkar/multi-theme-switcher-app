@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+:root {
+  --primary-bg: #fff5f5;
+  --secondary-bg: #ffecec;
+  --text-color: #d23669;
+  --text-secondary: #ff7aa2;
+  --accent-color: #ff4757;
+  --border-color: #ffccd5;
+  --select-bg: #ffebee;
+  --select-text: #d23669;
+  --font-family: 'Pacifico', cursive;
+  --border-radius: 16px;
+  --box-shadow: 0 4px 12px rgba(210, 54, 105, 0.1);
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  font-family: var(--font-family);
+}
+
+.header {
+  background-color: var(--primary-bg);
+  box-shadow: var(--box-shadow);
+  color: var(--text-color);
+}
+
+.nav a {
+  color: var(--text-color);
+}
+
+.nav a:hover {
+  color: var(--accent-color);
+}
+
+.button {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.button:hover {
+  background-color: #ff3344;
+}
+
+.link {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.link:hover {
+  background-color: #ff3344;
+}
